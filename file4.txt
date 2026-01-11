@@ -1,4 +1,0 @@
-Dokumen ini untuk melakukan REVERT
-Dokumen ini akan ditambahkan ke working directory
-Dokumen ini akan ditambahkan ke stage
-Dokumen ini akan ditambahkan ke commit
