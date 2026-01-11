@@ -1,0 +1,6 @@
+Tambahkan file_o5.txt
+Commit file_o5.txt ke Repository
+Ubah file_o5.txt
+Commit dengan amend ke Repository
+git commit --amend 
+Bentar ada yang belum ke commit > kelupaan 
